@@ -1,6 +1,6 @@
 1.1 David's User Stories
 
-1. As a *user**, I want to **have Bitbucket OAuth** in order to **access repository data for my application at a hackathon.**
+1. As a **user**, I want to **have Bitbucket OAuth** in order to **access repository data for my application at a hackathon.**
 
 2. As a **user**, I want to **have Github OAuth** in order to **access repository data for my application at a hackathon.**.
 
