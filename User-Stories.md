@@ -16,6 +16,10 @@
 
 8. As a **developer**, I want to **build an intuitive workflow** so that **users can use this application easier**. 
 
+9. As a **developer** I want to **build a client to consume our RESTful API** in order to **build a full application**.
+
+10. As a **user**, I want to **have access to realtime communication** in order to **build chat/realtime  applications**. 
+
 1.2 Marco's User Stories
 
 1.3 Kim's User Stories
